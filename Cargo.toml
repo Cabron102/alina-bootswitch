@@ -1,0 +1,8 @@
+[package]
+name = "alina-boot-switch"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "One-time UEFI boot switch from KDE Plasma Linux to Windows"
+[dependencies]
+
